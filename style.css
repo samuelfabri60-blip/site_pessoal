@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#minha_foto{
+    max-width: 100px;
+}
+#logo_ifes{
+    max-width: 200px;
+}
+:root{
+    --verde: rgb(0, 255, 0);
+    --preto: rgb(0, 0, 0);
+    --branco: rgb(255, 255, 255);
+
+}
+
+h1{
+    font-size:50px;
+    color: var(--verde);
+}
+
+h2{
+    color: var(--branco);
+}
+
+.links{
+    color: var(--verde)
+}
+
+header p{
+    font-size: 15px;
+    color: var(--branco);
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--branco);
+    background-color: rgb(66, 66, 66);
+    
+}
+
+nav ul {
+    background-color: var(--verde);
+    display: flex;
+    padding: 10px;
+    list-style: none;
+    gap: 10px;
+    justify-content: center;
+
+}
+
+nav a{
+    color:var(--preto);
+    text-decoration: none;
+    padding: 5px;
+}
+nav a:hover{
+    background-color: var(--branco);
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+#cabecalho-principal{
+    background-color: var(--preto);
+    padding: 10px 0;
+    text-align: center;
+    border-radius: 10px;
+}
